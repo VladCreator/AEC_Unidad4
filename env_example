@@ -1,0 +1,29 @@
+# Copia este archivo a .env. .env NO se sube: está en .gitignore.
+GEMINI_API_KEY=
+GEMINI_MODEL=gemini-3.1-flash-lite
+
+# LangSmith (la rúbrica pide trazas)
+LANGSMITH_TRACING=false
+LANGSMITH_API_KEY=
+LANGSMITH_PROJECT=aec-docente-libre
+
+# Google Sheets (servicio externo 1) · copia U4, no la hoja U3
+GOOGLE_SHEETS_ID=
+GOOGLE_SERVICE_ACCOUNT_JSON=
+GOOGLE_SHEET_BANCO=Banco_Preguntas
+GOOGLE_SHEET_LISTA=Lista_Oficial
+GOOGLE_SHEET_CALIFICACIONES=Calificaciones_AEC_U4
+GOOGLE_SHEET_ERRORES=Errores_AEC_U4
+# Ruta absoluta al JSON de la service account, fuera del repo.
+
+# MCP en línea (servicio externo 2)
+# Resend: URL https://mcp.resend.com/mcp, header Authorization, token re_...
+MCP_NOTIFICADOR_URL=
+MCP_NOTIFICADOR_TOKEN=
+MCP_NOTIFICADOR_HEADER=
+MCP_HERRAMIENTA=send-email
+RESEND_FROM=onboarding@resend.dev
+
+# Docente destinataria y modo de datos
+DOCENTE_EMAIL=docente@aec.example
+AEC_MODO_SINTETICO=0
